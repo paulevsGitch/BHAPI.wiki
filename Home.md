@@ -8,9 +8,9 @@ If you want you can contribute to this wiki with making tutorials and adding mis
 You can also ask any BHAPI-related questions on our **[Discord Server](https://discord.gg/qxcP8EjkUC)**
 
 **Tutorials:**
-- [Basic Setup](BasicSetup.md)
-- [Startup Events](StartupEvents.md)
-- [How to make a custom block](CustomBlock.md)
+- [Basic Setup](BasicSetup)
+- [Startup Events](StartupEvents)
+- [How to make a custom block](CustomBlock)
 
 **Documentation:**
-- [Registries](Registries.md)
+- [Registries](Registries)

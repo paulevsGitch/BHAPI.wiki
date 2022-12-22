@@ -72,7 +72,7 @@ These events are used to make some server-related things, for example custom com
 
 ### How to Register Events
 
-All events are stored in special event [registries](Registries.md). Each event type has its own registry, so
+All events are stored in special event [registries](Registries). Each event type has its own registry, so
 when you register your events you should place listeners methods into classes according to their type.
 Mixin events with different types in single class <u>will result with game crash</u>
 in specific environment.
@@ -120,7 +120,7 @@ public class TestEvent {
 }
 ```
 
-Inside listener methods you can call your even code, in our example - [block registration](CustomBlock.md).
+Inside listener methods you can call your even code, in our example - [block registration](CustomBlock).
 
 3. When you have class with listeners inside you need to **register it in your fabric.mod.json**
 - Find "entrypoints" tag in your fabric.mod.json (or create it)
@@ -175,7 +175,7 @@ startup and will execute body of your listener methods.
 
 ### Custom Events
 
-All events are stored in special event [registries](Registries.md). Each event [type](#event-types)
+All events are stored in special event [registries](Registries). Each event [type](#event-types)
 has its own registry, so when you need to make a custom event you should chouse its type.
 
 Example of custom events you can see in [BHCreative](https://github.com/paulevsGitch/BHCreative) mod
