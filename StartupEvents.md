@@ -12,7 +12,7 @@ This is usefulf when you need content of other mods during loading process, for 
 - [Events Order](#events-order)
 - [Event Types](#event-types)
 - [How to Register Events](#how-to-register-events)
-- [Custom Events]()
+- [Custom Events](#custom-events)
 
 ---
 

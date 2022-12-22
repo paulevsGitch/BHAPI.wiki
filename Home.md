@@ -13,4 +13,4 @@ You can also ask any BHAPI-related questions on our **[Discord Server](https://d
 - [How to make a custom block](CustomBlock)
 
 **Documentation:**
-- [Registries](Registries)
+- [Data Storage](DataStorage)
