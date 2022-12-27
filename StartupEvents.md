@@ -13,6 +13,7 @@ This is usefulf when you need content of other mods during loading process, for 
 - [Event Types](#event-types)
 - [How to Register Events](#how-to-register-events)
 - [Custom Events](#custom-events)
+- [Default Events](#default-events)
 
 ---
 
@@ -255,3 +256,23 @@ Usage of custom entry point:
 	]
 },
 ```
+
+### Default Events
+
+List of default BHAPI events by categories.
+
+**Common:**
+- StartupEvent - event called on game start, called before mods load content;
+- RecipeRegistryEvent - event for recipe registration;
+- AfterBlockAndItemsEvent - event that is called after all block and items are created;
+- BlockRegistryEvent - event to register blocks;
+- ItemRegistryEvent - event to register items;
+- EventRegistrationEvent - event to register other events, will be called before all other events.
+
+**Client:**
+- AfterTextureLoadedEvent - called after all textures are loaded;
+- TextureLoadingEvent - called during texture loading process, used to add custom textures to atlas;
+- TexturesReloadEvent - called on texturepack change.
+
+**Server:**
+- CommandRegistryEvent - called on server startup, used to register commands.
